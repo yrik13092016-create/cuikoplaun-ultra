@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cuikoplaun MOBILE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(155deg,#291348,#100b1d 65%);color:#fff;font:15px system-ui,Arial;min-height:100vh;padding:22px}
+header{display:flex;align-items:center;gap:12px;margin:8px 0 25px}.logo{background:#9854f6;border-radius:16px;padding:13px;font-size:25px}h1{font-size:25px;margin:0;font-weight:850}small{color:#cbaaff;letter-spacing:1.4px}
+.card{background:#2b1b43;border:1px solid #543879;border-radius:23px;padding:20px;margin-bottom:17px;box-shadow:0 12px 35px #0005}.eyebrow{font-size:11px;color:#cbaaff;font-weight:800;letter-spacing:1.4px}.hero{font-size:28px;font-weight:850;margin:7px 0}.muted{color:#c7bdd4;font-size:13px}
+select,button{width:100%;border-radius:14px;padding:14px;margin-top:9px;font-size:15px}select{background:#1b1229;color:white;border:1px solid #7651a0}button{border:0;background:linear-gradient(90deg,#9147ed,#b477ff);color:white;font-weight:850}button:active{transform:scale(.99)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#211633;border-radius:16px;padding:15px}.tile b{display:block;margin:7px 0}.status{background:#1b1428;border-radius:14px;padding:14px;color:#d9cde9;font-size:12px;line-height:1.5}.footer{text-align:center;color:#8f829e;font-size:11px;margin:22px}
+</style></head><body>
+<header><div class="logo">🎮</div><div><h1>cuikoplaun</h1><small>MOBILE • JAVA EDITION</small></div></header>
+<section class="card"><div class="eyebrow">ПРИВЕТ, ИГРОК!</div><div class="hero">Твой мир ждёт.</div><div class="muted">Minecraft Java Edition на Android</div><p class="eyebrow" style="margin-top:22px">ВЕРСИЯ ИГРЫ</p>
+<select id="version"><option>1.21.11</option><option>1.21.4</option><option>1.20.1</option><option>1.19.4</option><option>1.16.5</option></select>
+<button onclick="document.getElementById('status').textContent='Это пока демонстрация интерфейса. Для реального запуска нужны Java runtime, игровые файлы и безопасный вход Microsoft. Они ещё не подключены.'">▶ ЗАПУСТИТЬ MINECRAFT</button></section>
+<p class="eyebrow">БЫСТРЫЕ НАСТРОЙКИ</p><div class="tiles">
+<div class="tile">🧠<b>Память</b><span class="muted">Авто</span></div><div class="tile">🎮<b>Управление</b><span class="muted">Сенсорное</span></div>
+<div class="tile">👤<b>Профиль</b><span class="muted">Не подключён</span></div><div class="tile">🧩<b>Моды</b><span class="muted">Скоро</span></div></div>
+<div id="status" class="status" style="margin-top:16px">Готов к настройке. Выбери версию Minecraft.</div>
+<div class="footer">cuikoplaun MOBILE • prototype 0.1.0</div></body></html>
